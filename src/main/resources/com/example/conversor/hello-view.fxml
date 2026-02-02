@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox alignment="CENTER" prefHeight="706.0" prefWidth="1010.0" spacing="20.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.conversor.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+   <Pane prefHeight="666.0" prefWidth="984.0" style="-fx-background-color: #A50044;">
+      <children>
+         <Text fill="WHITE" layoutX="37.0" layoutY="82.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Conversor De Temperatura" textAlignment="CENTER" wrappingWidth="932.65625">
+            <font>
+               <Font name="MS Outlook" size="64.0" />
+            </font>
+         </Text>
+         <TextField editable="false" layoutX="385.0" layoutY="142.0" prefHeight="0.0" prefWidth="199.0" promptText="Digite aqui a sua temperatura" style="-fx-background-color: #004D98;">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </TextField>
+          <Button layoutX="413.0" layoutY="340.0" onAction="#onHelloButtonClick" style="-fx-background-color: EDBB00;" text="Converter Tempreratura" textAlignment="CENTER" />
+         <ChoiceBox layoutX="410.0" layoutY="193.0" prefWidth="150.0" style="-fx-background-color: #004D98;" />
+         <ChoiceBox layoutX="410.0" layoutY="242.0" prefWidth="150.0" style="-fx-background-color: #004D98;" />
+         <TabPane layoutX="92.0" layoutY="72.0" />
+         <TextField editable="false" layoutX="385.0" layoutY="291.0" prefHeight="0.0" prefWidth="199.0" promptText="Digite aqui a sua temperatura" style="-fx-background-color: #004D98;" text="A sua temperatura é:">
+            <font>
+               <Font size="14.0" />
+            </font>
+         </TextField>
+         <Label layoutX="385.0" layoutY="197.0" text="DE:" />
+         <Label layoutX="380.0" layoutY="246.0" text="Para:" />
+      </children>
+   </Pane>
+   <cursor>
+      <Cursor fx:constant="CROSSHAIR" />
+   </cursor>
+</VBox>
